@@ -1,0 +1,1 @@
+Twin-sleeve stocks bot: slow rotation holds the top 3 of NVDAX/QQQX/SPYX/TSLAX by trailing 240-bar return (30% of equity each), while a fast momentum sleeve buys NVDAX/TSLAX on strong 60-bar bursts (20% of equity, +150/-100 bps exits, 180-bar time stop).
